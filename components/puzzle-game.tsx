@@ -225,6 +225,20 @@ export function PuzzleGame() {
           Click on tiles adjacent to the empty space to slide them. Arrange all tiles to recreate the Symbiotic logo!
         </p>
       </div>
+
+      <div className="text-center text-sm text-muted-foreground font-[family-name:var(--font-dm-sans)]">
+        <p>
+          made with 💚 love by{" "}
+          <a
+            href="https://x.com/0xrayson"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-secondary hover:underline transition-colors"
+          >
+            @0xrayson
+          </a>
+        </p>
+      </div>
     </div>
   )
 }
